@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Som_lixo",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.5360091,
+  "exportDir":"",
+  "name":"Som_lixo",
+  "parent":{
+    "name":"som",
+    "path":"folders/som.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Som_lixo.mp3",
+  "volume":1.0,
+}

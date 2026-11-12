@@ -1,0 +1,4 @@
+global.plasticosreciclados=0
+global.metaisreciclados=0
+global.madeirasrecicladas=0
+global.organicosreciclados=0

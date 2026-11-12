@@ -1,0 +1,2 @@
+indo=false
+podeabrir=true
