@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite_olayer",
-    "path":"sprites/Sprite_olayer/Sprite_olayer.yy",
+    "name":"Sprite_player",
+    "path":"sprites/Sprite_player/Sprite_player.yy",
   },
   "spriteMaskId":null,
   "visible":true,

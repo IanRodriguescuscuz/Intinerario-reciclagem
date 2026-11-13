@@ -13,7 +13,7 @@ switch Obj_livroUI.paginaatual
 {
 case 0:
 material=Sprite_plasticohud
-custo=global.levelmelhoria1*2
+custo=global.levelmelhoria1*1
 funcaoDEclique=uparbolsa
 break;
 
