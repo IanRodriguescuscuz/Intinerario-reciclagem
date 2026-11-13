@@ -5,4 +5,4 @@ maca.depth=depth-1
 maca.minhaarvore=id
 lixoatual++
 }
-alarm[1]=irandom_range(24,16)
+alarm[1]=irandom_range(240,1600)
