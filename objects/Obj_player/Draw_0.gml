@@ -40,4 +40,3 @@ break;
 }
 
 draw_set_font(Fonte_teste)
-

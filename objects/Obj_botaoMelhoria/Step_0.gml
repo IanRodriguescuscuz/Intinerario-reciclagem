@@ -18,6 +18,9 @@ funcaoDEclique=uparbolsa
 break;
 
 case 1:
+material=Sprite_metalhud
+custo=global.levelmelhoria2*5
+funcaoDEclique=uparvareta
 break;
 
 case 2:

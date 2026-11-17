@@ -3,7 +3,7 @@
   "%Name":"Sprite_ponte",
   "bboxMode":0,
   "bbox_bottom":45,
-  "bbox_left":12,
+  "bbox_left":13,
   "bbox_right":115,
   "bbox_top":16,
   "collisionKind":1,

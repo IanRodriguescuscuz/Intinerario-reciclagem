@@ -10,6 +10,7 @@ desenho=pagina0
 break;
 
 case 1:
+desenho=pagina1
 break;
 
 case 2:

@@ -5,7 +5,7 @@ alarm[0]=40
 
 aberto=false
 
-pagina=[0,1,2,3,4,5,6]
+pagina=[0,1]
 paginaatual=0
 
 desenho=Sprite_maca

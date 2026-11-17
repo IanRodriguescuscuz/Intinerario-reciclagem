@@ -13,5 +13,7 @@ if (keyboard_check_pressed(ord("E"))and global.madeirasrecicladas>=10)
 	instance_destroy(Object_ponte.bloqueador)
 	instance_destroy(Object_ponte.bloqueador1)
 	global.madeirasrecicladas-=10
+	instance_destroy(self)
+	instance_destroy(meuapontador)
 }
 }

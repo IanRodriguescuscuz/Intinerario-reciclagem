@@ -1,2 +1,2 @@
-bloqueador=instance_create_depth(455,355,depth,Obj_colisao)
-bloqueador1=instance_create_depth(455,340,depth,Obj_colisao)
+bloqueador=instance_create_depth(1781,483,depth,Obj_colisao)
+bloqueador1=instance_create_depth(1781,493,depth,Obj_colisao)
