@@ -12,5 +12,6 @@ if (keyboard_check_pressed(ord("E"))and global.metaisreciclados>=3)
 	quebrado=false
     sprite_index=Sprite_lamparina
 	global.metaisreciclados-=3
+	tremer(10)
 }
 }

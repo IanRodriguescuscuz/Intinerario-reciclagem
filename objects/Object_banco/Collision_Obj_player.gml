@@ -12,5 +12,6 @@ if (keyboard_check_pressed(ord("E"))and global.madeirasrecicladas>=2)
 	quebrado=false
     sprite_index=SpritebancoQuebrado
 	global.madeirasrecicladas-=2
+	tremer(10)
 }
 }

@@ -12,5 +12,6 @@ if (keyboard_check_pressed(ord("E"))and global.madeirasrecicladas>=5)
 	quebrado=false
     sprite_index=Spr_casamarrom
 	global.madeirasrecicladas-=5
+	tremer(10)
 }
 }
