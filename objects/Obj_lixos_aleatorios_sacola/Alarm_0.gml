@@ -1,3 +1,3 @@
 caindo=false
 depth=-y
-alarm[1]=30
+alarm[1]=15

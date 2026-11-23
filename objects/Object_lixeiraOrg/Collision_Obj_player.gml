@@ -19,5 +19,15 @@ if keyboard_check_pressed(ord("E"))
         if (_arr[i] == Sprite_maca) {
             array_delete(_arr, i, 1)
         }
-    }
+		}
+		for (var i = array_length(_arr) - 1; i >= 0; i--) {
+        if (_arr[i] == SpriteTrigoHUD) {
+            array_delete(_arr, i, 1)
+        }
+		}
+		for (var i = array_length(_arr) - 1; i >= 0; i--) {
+        if (_arr[i] == SpritecenouraHUD) {
+            array_delete(_arr, i, 1)
+        }
+		}
 }
