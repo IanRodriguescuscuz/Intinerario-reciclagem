@@ -1,0 +1,5 @@
+draw_set_colour(c_black)
+draw_set_alpha(alfa)
+draw_rectangle(0,0,3200,1809,false)
+draw_set_alpha(1)
+draw_set_colour(c_white)

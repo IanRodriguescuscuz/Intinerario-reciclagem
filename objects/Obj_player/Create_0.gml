@@ -1,6 +1,6 @@
 hsp=0
 vsp=0
-spd=4
+spd=1
 //mover pro script
 global.lixos=0
 
