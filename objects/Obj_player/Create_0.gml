@@ -1,8 +1,9 @@
 hsp=0
 vsp=0
-spd=1
+spd=4
 //mover pro script
 global.lixos=0
+
 //estilo
 alfadesenho=1
 balanco = 0

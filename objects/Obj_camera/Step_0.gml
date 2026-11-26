@@ -1,4 +1,4 @@
-if (instance_exists(Obj_player))
+if (instance_exists(Obj_player) and global.acabou=false)
 {
 alvo=Obj_player
 }
