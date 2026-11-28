@@ -1,5 +1,4 @@
 <img width="1902" height="972" alt="image" src="https://github.com/user-attachments/assets/6e81a932-0cfc-4728-bc1f-d7e9f24dbb88" />
-# Intinerario-reciclagem
 
 # Limpeza City!!
 
