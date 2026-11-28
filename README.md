@@ -8,4 +8,4 @@ O projeto foi desenvolvido como ferramenta para a disciplina **Itinerário Exten
 
 **Como acessar:** disponibilizamos o executável no drive (https://drive.google.com/file/d/1r_dtCGlobODhERYAyZLZEIdR6CW8Wah3/view?usp=sharing). Porém, se preferir, o jogo também pode ser acessado pelo Opera Games, por meio do link abaixo:
 
->>> https://drive.google.com/file/d/1r_dtCGlobODhERYAyZLZEIdR6CW8Wah3/view?usp=sharing
+>>> https://gx.games/games/rbid25/limpeza-city/
